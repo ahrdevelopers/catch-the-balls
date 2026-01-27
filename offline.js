@@ -1,0 +1,32 @@
+﻿{
+	"version": 1590499353,
+	"fileList": [
+		"data.js",
+		"c2runtime.js",
+		"jquery-3.4.1.min.js",
+		"offlineClient.js",
+		"images/ball-sheet0.png",
+		"images/emiter-sheet0.png",
+		"images/endarea-sheet0.png",
+		"images/glows-sheet0.png",
+		"images/glows-sheet1.png",
+		"images/glows-sheet2.png",
+		"images/ground-sheet0.png",
+		"images/ui-sheet0.png",
+		"images/pause-sheet0.png",
+		"images/ballcounttext.png",
+		"images/glow-sheet0.png",
+		"images/glow2-sheet0.png",
+		"images/play-sheet0.png",
+		"images/restart-sheet0.png",
+		"images/arrow-sheet0.png",
+		"media/crowd.ogg",
+		"media/background.ogg",
+		"icon-16.png",
+		"icon-32.png",
+		"icon-114.png",
+		"icon-128.png",
+		"icon-256.png",
+		"loading-logo.png"
+	]
+}
